@@ -29,9 +29,9 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |Registradores |registrar as histórias de usuários dos clientes
 |Clientes |Usar o software
 ## 3.2.Histórias de Usuários
-|professor|monitor |aluno |servidores
+|professor|monitor |aluno |coordenador
 |---|---|---|---|
-| eu quero saber as horas que as chaves estão disponíveis sem problemas,também quero ter certeza de que as chaves estão seguras e que apenas pessoas autorizadas têm acesso a elas | do monitor de ter acesso às chaves do laboratório, bem como a necessidade de garantir que as chaves estejam seguras e acessíveis apenas por pessoas autorizadas |Como um aluno, eu quero saber quem está com as chaves. Eu também quero ter certeza de que as chaves estão seguras e que apenas pessoas autorizadas têm acesso a elas. |
+| eu quero saber as horas que as chaves estão disponíveis sem problemas,também quero ter certeza de que as chaves estão seguras e que apenas pessoas autorizadas têm acesso a elas | do monitor de ter acesso às chaves do laboratório, bem como a necessidade de garantir que as chaves estejam seguras e acessíveis apenas por pessoas autorizadas |Como um aluno, eu quero saber quem está com as chaves. Eu também quero ter certeza de que as chaves estão seguras e que apenas pessoas autorizadas têm acesso a elas. | eu como coordenador desejo uma forma de mostrar advertência ao aluno ou professor caso não entregue as chaves ou perca alem de colocar um tempo para ficar no lab
 
 
 
