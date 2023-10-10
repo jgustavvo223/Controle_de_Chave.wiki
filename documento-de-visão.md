@@ -28,7 +28,9 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |Desenvolvedores  |Programar o software
 |Registradores |registrar as histórias de usuários dos clientes
 |Clientes |Usar o software
-
+## 3.2.Histórias de Usuários
+|professor|monitor |aluno |servidores
+| fhf|f cff |
 
 
 
