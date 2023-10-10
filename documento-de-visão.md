@@ -1,17 +1,17 @@
-# #1. Introdução
+# 1. Introdução
 |-------|--------
-#1.1 Propósito
+##  1.1 Propósito
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do controle das chaves.
-#2.2.Escopo
+##  2.2.Escopo
 Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento das chaves referente à disponibilidade delas no Instituto Federal do Piauí,Campus Angical.
 
 A direção busca uma solução em software para substituir um sistema manual da solicitaçaõ delas, sendo que, deve possuir como característica fundamental a versatilidade.
 
 O software, a ser implementado, deve monitorar as chaves dos laboratórios,mantendo os responsáveis ​​informados,além da possilidade de solicitação delas.
-#1.3.Visão geral
+##  1.3.Visão geral
 Este documento descreve os detalhes sobre as características do software Controle de Chaves a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual o problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
-#2.Posição
-#2.1.Oportunidade de Negócios
+# 2.Posição
+## 2.1.Oportunidade de Negócios
 A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades das coordenadas. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
 
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
