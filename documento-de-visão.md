@@ -29,9 +29,9 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |Registradores |registrar as histórias de usuários dos clientes
 |Clientes |Usar o software
 ## 3.2.Histórias de Usuários
-|professor|monitor |aluno |coordenador
+|professor|guarda |aluno |coordenador
 |---|---|---|---|
-| eu quero saber as horas que as chaves estão disponíveis sem problemas,também quero ter certeza de que as chaves estão seguras e que apenas pessoas autorizadas têm acesso a elas |quero ter acesso às chaves do laboratório, bem como a necessidade de garantir que as chaves estejam seguras e acessíveis apenas por pessoas autorizadas tambem uma forma rápida e segura para a devolução delas |Como um aluno, eu quero saber quem está com as chaves. Eu também quero ter certeza de que as chaves estão seguras e que apenas pessoas autorizadas têm acesso a elas,além de solicitar elas. | eu como coordenador desejo uma forma de mostrar advertência ao aluno ou professor caso não entregue as chaves ou perca alem de colocar um tempo para ficar no lab
+| eu quero saber as horas que as chaves estão disponíveis sem problemas,também quero ter certeza de que as chaves estão seguras e que apenas pessoas autorizadas têm acesso a elas |eu como guarda desejo quando terminar de usar a chave,guarda-la em um lugar para outra pesoa pedir,tambem queria saber se as chaves estão atrasadas ou que sumiu com elas |Como um aluno, eu quero saber quem está com as chaves. Eu também quero ter certeza de que as chaves estão seguras e que apenas pessoas autorizadas têm acesso a elas,além de solicitar elas. | eu como coordenador desejo uma forma de mostrar advertência ao aluno ou professor caso não entregue as chaves ou perca alem de colocar um tempo para ficar no lab
 # 4.Visão Geral
 O sistema oferecerá uma maneira informatizada e eficiente de controlar o fluxo de chaves utilizando um registro  da pessoa responsável pelas chaves. O registro fará a identificação da pessoa ,remetendo a responsabilidade dele, dessa forma os quem precisar da chave ​​​​receberão uma notificação informando o horário de início e fim do uso. Os usuários terão acesso ao histórico escolar da chave, que fornecerá informações como: chave disponível,localização dela e requerimento de uso dela
 
