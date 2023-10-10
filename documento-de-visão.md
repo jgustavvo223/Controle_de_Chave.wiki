@@ -30,7 +30,8 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |Clientes |Usar o software
 ## 3.2.Histórias de Usuários
 |professor|monitor |aluno |servidores
-| fhf|f cff |
+|---|---|---|---|
+| eu quero ter acesso às chaves da sala de aula para que eu possa entrar e sair da sala sem problemas. Eu também quero ter certeza de que as chaves estão seguras e que apenas pessoas autorizadas têm acesso a elas | | |
 
 
 
