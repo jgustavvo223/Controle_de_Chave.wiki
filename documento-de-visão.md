@@ -18,9 +18,23 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 ## 2.Instrução do Problema
 | Problema | Dificuldade do Controle das Chaves |
 |---|---|
-|afetado(s)|professores,alunos,monitores,guardas |
-|consequência | |
-|solução | |
+|afetado(s)|professores,alunos,monitores,guardas,zeladores |
+|consequência |depredação do laboratório,aulas canceladas,falta de limpeza|
+|solução |uma forma de registrar a disponibilidade das chaves,além de haver uma autorização para pegar elas|
+# 3.Descrições do usuário
+## 3.1.Resumo
+|Nome |Descrição |Responsabilidade |
+|---|---|---|
+|Desenvolvedores |Programar o software|
+|Registradores|registrar as histórias de usuários dos clientes|
+|Clientes |Usar o software|
+
+
+
+
+
+
+
 
 
 
