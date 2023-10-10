@@ -1,8 +1,8 @@
 # 1. Introdução
-|-------|--------
-##  1.1 Propósito
+
+# 1.1 Propósito
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do controle das chaves.
-##  2.2.Escopo
+## 2.2.Escopo
 Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento das chaves referente à disponibilidade delas no Instituto Federal do Piauí,Campus Angical.
 
 A direção busca uma solução em software para substituir um sistema manual da solicitaçaõ delas, sendo que, deve possuir como característica fundamental a versatilidade.
