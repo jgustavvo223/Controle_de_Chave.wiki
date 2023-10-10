@@ -23,11 +23,11 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |solução |uma forma de registrar a disponibilidade das chaves,além de haver uma autorização para pegar elas|
 # 3.Descrições do usuário
 ## 3.1.Resumo
-|Nome |Descrição |Responsabilidade |
-|---|---|---|
-|Desenvolvedores |Programar o software|
-|Registradores|registrar as histórias de usuários dos clientes|
-|Clientes |Usar o software|
+|Nome |Responsabilidade |
+|---|---|
+|Desenvolvedores  |Programar o software
+|Registradores |registrar as histórias de usuários dos clientes
+|Clientes |Usar o software
 
 
 
