@@ -31,7 +31,7 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 ## 3.2.Histórias de Usuários
 |professor|monitor |aluno |servidores
 |---|---|---|---|
-| eu quero ter acesso às chaves da sala de aula para que eu possa entrar e sair da sala sem problemas. Eu também quero ter certeza de que as chaves estão seguras e que apenas pessoas autorizadas têm acesso a elas |Essa história de usuário descreve a necessidade do monitor de ter acesso às chaves do laboratório, bem como a necessidade de garantir que as chaves estejam seguras e acessíveis apenas por pessoas autorizadas |Como um aluno, eu quero ter acesso às chaves do laboratório para que eu possa entrar e sair do laboratório sem problemas. Eu também quero ter certeza de que as chaves estão seguras e que apenas pessoas autorizadas têm acesso a elas. |
+| eu quero saber as horas que as chaves estão disponíveis sem problemas,também quero ter certeza de que as chaves estão seguras e que apenas pessoas autorizadas têm acesso a elas | do monitor de ter acesso às chaves do laboratório, bem como a necessidade de garantir que as chaves estejam seguras e acessíveis apenas por pessoas autorizadas |Como um aluno, eu quero saber quem está com as chaves. Eu também quero ter certeza de que as chaves estão seguras e que apenas pessoas autorizadas têm acesso a elas. |
 
 
 
