@@ -2,6 +2,6 @@
 
 # 2-Cartão CRC
 
-|Classe:Posse|
-|-----|-----|
-|dgjgrgtrwt|carrpw |
+|Classe:posse|
+|------|------|
+|dgjgrgt|carrp|
