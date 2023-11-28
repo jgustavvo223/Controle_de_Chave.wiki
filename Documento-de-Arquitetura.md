@@ -1,5 +1,6 @@
 
 ![image](https://github.com/jgustavvo223/Controle_de_Chave/assets/146004531/653932aa-4743-480b-a47f-f5c68fd6b460)
+![image](https://github.com/jgustavvo223/Controle_de_Chave/assets/146004531/a4a2be09-83bb-4f16-89bc-28d8045a808f)
 
 
 # 3.2.1-Cartão CRC
@@ -12,4 +13,3 @@
 Responsabilidade: cadastrar()
 
 
-![Diagrama sem nome drawio](https://github.com/jgustavvo223/Controle_de_Chave/assets/146004531/dc064e50-44f3-47b6-bb49-65b065cddc71)
