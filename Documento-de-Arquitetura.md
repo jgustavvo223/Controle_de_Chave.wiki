@@ -1,4 +1,6 @@
 
+![image](https://github.com/jgustavvo223/Controle_de_Chave/assets/146004531/653932aa-4743-480b-a47f-f5c68fd6b460)
+
 
 # 3.2.1-Cartão CRC
 
