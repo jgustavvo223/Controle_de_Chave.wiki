@@ -2,6 +2,14 @@
 
 # 2-Cartão CRC
 
-|Classe|posse|
-|------|------|
-|dgjgrgt|carrp|
+<b style="font-weight:normal;" id="docs-internal-guid-a862f22d-7fff-007f-707d-8952d39d5931"><div dir="ltr" style="margin-left:-72pt;" align="left">
+Classe: Autorização
+--
+Responsabilidade | Colaboração
+Cadastar() | colaboradora:USUARIO e CHAVEcolaboração: -pesquisarUsuario  -pesquisarChave
+getCoordenador(coordenador) | colaboradora:USUARIO e CHAVEcolaboração:-Usuário:getNome()-Chave: getChave()
+setCoordenador() | colaboradora:USUARIO e CHAVEcolaboração: -pesquisarUsuario  -pesquisarChave
+Verificar(USUARIO) |  
+pesquisar(CHAVE) | colaboradora:USUARIO e CHAVEcolaboração: -pesquisarUsuario  -pesquisarChave
+
+</div></b>
