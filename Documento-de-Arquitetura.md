@@ -10,6 +10,12 @@
 ## 3.2.2-Lógica das Responsabilidades
 
 ### Classe: posse
-Responsabilidade: cadastrar()
+Responsabilidade: cadastrar()-cadastrar a posse de uma chave a alguem
+* Verificar se usuário e chave existem
+* Verificar as chaves  está com uma pessoa
+Responsabilidade: emAberto()- as chaves que não está com ninguém
+* Fazer uma listagem de chaves não em uso
+* Informar o nome do usuário e da chave
+
 
 
